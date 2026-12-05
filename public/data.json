@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "title": "Roblox",
+    "coverPhoto": "https://placehold.co/600x400?text=Roblox",
+    "category": "Adventure",
+    "downloadLink": "https://play.google.com/store/search?q=Roblox&c=apps",
+    "description": "Roblox is an online gaming platform where players can explore millions of user-created experiences, build worlds, and play with friends.",
+    "ratings": "4.6",
+    "developer": "Roblox Corporation"
+  },
+  {
+    "id": "2",
+    "title": "Minecraft",
+    "coverPhoto": "https://placehold.co/600x400?text=Minecraft",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a creative sandbox game where players can build structures, explore vast worlds, gather resources, and create amazing projects.",
+    "ratings": "4.5",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "3",
+    "title": "Subway Surfers",
+    "coverPhoto": "https://placehold.co/600x400?text=Subway+Surfers",
+    "category": "Arcade",
+    "downloadLink": "https://play.google.com/store/search?q=Subway%20Surfers&c=apps",
+    "description": "Subway Surfers is an exciting endless runner game where players run through railway tracks, collect coins, and avoid obstacles.",
+    "ratings": "4.6",
+    "developer": "SYBO Games"
+  },
+  {
+    "id": "4",
+    "title": "Candy Crush Saga",
+    "coverPhoto": "https://placehold.co/600x400?text=Candy+Crush",
+    "category": "Puzzle",
+    "downloadLink": "https://www.king.com/game/candycrush",
+    "description": "Candy Crush Saga is a colorful puzzle game where players match candies, complete challenging levels, and unlock exciting rewards.",
+    "ratings": "4.5",
+    "developer": "King"
+  },
+  {
+    "id": "5",
+    "title": "eFootball",
+    "coverPhoto": "https://placehold.co/600x400?text=eFootball",
+    "category": "Sports",
+    "downloadLink": "https://www.konami.com/efootball/",
+    "description": "eFootball is a football simulation game where players build their dream teams, compete in matches, and experience realistic football gameplay.",
+    "ratings": "4.5",
+    "developer": "Konami"
+  },
+  {
+    "id": "6",
+    "title": "Asphalt Legends",
+    "coverPhoto": "https://placehold.co/600x400?text=Asphalt+Legends",
+    "category": "Racing",
+    "downloadLink": "https://asphaltlegends.com/",
+    "description": "Asphalt Legends is an exciting racing game featuring high-performance cars, beautiful tracks, and competitive racing challenges.",
+    "ratings": "4.4",
+    "developer": "Gameloft"
+  },
+  {
+    "id": "7",
+    "title": "8 Ball Pool",
+    "coverPhoto": "https://placehold.co/600x400?text=8+Ball+Pool",
+    "category": "Sports",
+    "downloadLink": "https://www.miniclip.com/games/8-ball-pool-multiplayer/en/",
+    "description": "8 Ball Pool is a multiplayer billiards game where players compete in pool matches, improve their skills, and challenge friends.",
+    "ratings": "4.7",
+    "developer": "Miniclip"
+  },
+  {
+    "id": "8",
+    "title": "Stardew Valley",
+    "coverPhoto": "https://placehold.co/600x400?text=Stardew+Valley",
+    "category": "Simulation",
+    "downloadLink": "https://www.stardewvalley.net/",
+    "description": "Stardew Valley is a relaxing farming simulation game where players grow crops, raise animals, build relationships, and develop their own farm.",
+    "ratings": "4.8",
+    "developer": "ConcernedApe"
+  },
+  {
+    "id": "9",
+    "title": "Toca Boca World",
+    "coverPhoto": "https://placehold.co/600x400?text=Toca+Boca",
+    "category": "Simulation",
+    "downloadLink": "https://tocaboca.com/",
+    "description": "Toca Boca World is a creative simulation game where players design characters, decorate homes, and create their own stories.",
+    "ratings": "4.4",
+    "developer": "Toca Boca"
+  },
+  {
+    "id": "10",
+    "title": "Monument Valley",
+    "coverPhoto": "https://placehold.co/600x400?text=Monument+Valley",
+    "category": "Puzzle",
+    "downloadLink": "https://www.monumentvalleygame.com/",
+    "description": "Monument Valley is a beautiful puzzle adventure game featuring optical illusions, impossible architecture, and creative level designs.",
+    "ratings": "4.7",
+    "developer": "ustwo games"
+  },
+  {
+    "id": "11",
+    "title": "Alto's Odyssey",
+    "coverPhoto": "https://placehold.co/600x400?text=Altos+Odyssey",
+    "category": "Adventure",
+    "downloadLink": "https://www.altosodyssey.com/",
+    "description": "Alto's Odyssey is a relaxing adventure game where players snowboard across beautiful deserts, explore landscapes, and discover hidden locations.",
+    "ratings": "4.6",
+    "developer": "Team Alto"
+  },
+  {
+    "id": "12",
+    "title": "Ludo King",
+    "coverPhoto": "https://placehold.co/600x400?text=Ludo+King",
+    "category": "Board",
+    "downloadLink": "https://ludoking.com/",
+    "description": "Ludo King is a digital board game that brings the classic Ludo experience to mobile devices with online and offline multiplayer modes.",
+    "ratings": "4.2",
+    "developer": "Gametion Technologies"
+  },
+  {
+    "id": "13",
+    "title": "Chess.com",
+    "coverPhoto": "https://placehold.co/600x400?text=Chess",
+    "category": "Strategy",
+    "downloadLink": "https://www.chess.com/",
+    "description": "Chess.com is an online chess platform where players can compete, solve puzzles, learn strategies, and improve their chess skills.",
+    "ratings": "4.7",
+    "developer": "Chess.com"
+  },
+  {
+    "id": "14",
+    "title": "Hill Climb Racing",
+    "coverPhoto": "https://placehold.co/600x400?text=Hill+Climb+Racing",
+    "category": "Racing",
+    "downloadLink": "https://www.fingersoft.com/games/hill-climb-racing/",
+    "description": "Hill Climb Racing is a fun physics-based driving game where players drive across challenging hills, collect coins, and upgrade vehicles.",
+    "ratings": "4.3",
+    "developer": "Fingersoft"
+  },
+  {
+    "id": "15",
+    "title": "Geometry Dash",
+    "coverPhoto": "https://placehold.co/600x400?text=Geometry+Dash",
+    "category": "Arcade",
+    "downloadLink": "https://www.robtopgames.com/",
+    "description": "Geometry Dash is a rhythm-based platform game where players navigate challenging levels filled with obstacles while following music beats.",
+    "ratings": "4.6",
+    "developer": "RobTop Games"
+  },
+  {
+    "id": "16",
+    "title": "Crossy Road",
+    "coverPhoto": "https://placehold.co/600x400?text=Crossy+Road",
+    "category": "Arcade",
+    "downloadLink": "https://www.crossyroad.com/",
+    "description": "Crossy Road is an entertaining arcade game where players guide characters across busy roads, rivers, and railway tracks.",
+    "ratings": "4.5",
+    "developer": "HIPSTER WHALE"
+  },
+  {
+    "id": "17",
+    "title": "The Sims FreePlay",
+    "coverPhoto": "https://placehold.co/600x400?text=The+Sims+FreePlay",
+    "category": "Simulation",
+    "downloadLink": "https://www.ea.com/games/the-sims/the-sims-freeplay",
+    "description": "The Sims FreePlay is a life simulation game where players create characters, build houses, develop relationships, and manage everyday activities.",
+    "ratings": "4.3",
+    "developer": "Electronic Arts"
+  },
+  {
+    "id": "18",
+    "title": "Township",
+    "coverPhoto": "https://placehold.co/600x400?text=Township",
+    "category": "Simulation",
+    "downloadLink": "https://www.playrix.com/games/township/",
+    "description": "Township is a city-building and farming simulation game where players grow crops, manage factories, and develop a beautiful town.",
+    "ratings": "4.6",
+    "developer": "Playrix"
+  },
+  {
+    "id": "19",
+    "title": "Angry Birds 2",
+    "coverPhoto": "https://placehold.co/600x400?text=Angry+Birds+2",
+    "category": "Puzzle",
+    "downloadLink": "https://www.angrybirds.com/",
+    "description": "Angry Birds 2 is a physics-based puzzle game where players solve creative challenges using unique bird abilities and strategic timing.",
+    "ratings": "4.2",
+    "developer": "Rovio Entertainment"
+  },
+  {
+    "id": "20",
+    "title": "Fruit Ninja",
+    "coverPhoto": "https://placehold.co/600x400?text=Fruit+Ninja",
+    "category": "Arcade",
+    "downloadLink": "https://halfbrick.com/our-games/fruit-ninja/",
+    "description": "Fruit Ninja is an entertaining arcade game where players slice flying fruit, earn points, and complete different game modes.",
+    "ratings": "4.4",
+    "developer": "Halfbrick Studios"
+  }
+]
