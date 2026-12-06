@@ -3,6 +3,7 @@ import Root from "../layouts/Root";
 import About from "../pages/About";
 import Home from "../pages/Home";
 import GameDetails from "../pages/GameDetails";
+import Games from "../pages/Games";
 
 export const router = createBrowserRouter([
   {
@@ -12,6 +13,11 @@ export const router = createBrowserRouter([
       {
         index: true,
         Component: Home,
+        loader: () => fetch("/data.json"),
+      },
+      {
+        path: "/games",
+        Component: Games,
         loader: () => fetch("/data.json"),
       },
       {

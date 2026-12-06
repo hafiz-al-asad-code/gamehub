@@ -8,6 +8,9 @@ const Navbar = () => {
         <NavLink to="/">Home</NavLink>
       </li>
       <li>
+        <NavLink to="/games">Games</NavLink>
+      </li>
+      <li>
         <NavLink to="/about">About</NavLink>
       </li>
     </>
