@@ -4,7 +4,7 @@ import { Carousel } from "react-responsive-carousel";
 
 const Banner = ({ data }) => {
   return (
-    <div className="my-[30px]">
+    <div className="my-[50px]">
       <Carousel
         autoPlay={true}
         infiniteLoop={true}
