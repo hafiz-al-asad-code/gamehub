@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router";
 import Root from "../layouts/Root";
 import About from "../pages/About";
 import Home from "../pages/Home";
+import GameDetails from "../pages/GameDetails";
 
 export const router = createBrowserRouter([
   {
@@ -16,6 +17,10 @@ export const router = createBrowserRouter([
       {
         path: "/about",
         Component: About,
+      },
+      {
+        path: "/gameDetails",
+        Component: GameDetails,
       },
     ],
   },

@@ -1,6 +1,8 @@
 import React from "react";
 import Banner from "../components/Banner/Banner";
 import { useLoaderData } from "react-router";
+import PopularGames from "../components/PopularGames/PopularGames";
+import Newsletter from "../components/Newletter/Newsletter";
 
 const Home = () => {
   const data = useLoaderData();
@@ -8,6 +10,8 @@ const Home = () => {
   return (
     <div>
       <Banner data={data}></Banner>
+      <PopularGames data={data}></PopularGames>
+      <Newsletter></Newsletter>
     </div>
   );
 };
