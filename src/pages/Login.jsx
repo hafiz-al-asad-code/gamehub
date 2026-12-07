@@ -1,8 +1,9 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import { Link } from "react-router";
 import AuthContext from "../contexts/AuthContext";
 
 const Login = () => {
+  const [error, setError] = useState("");
   const { loginUser, googleLogin } = use(AuthContext);
 
   const handleLogin = (e) => {
@@ -10,6 +11,17 @@ const Login = () => {
     const email = e.target.email.value;
     const password = e.target.password.value;
     console.log(email, password);
+
+    const passwordRegEx = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
+
+    setError("");
+
+    if (!passwordRegEx.test(password)) {
+      setError(
+        "Password must contain at least 6 characters, including one uppercase and one lowercase letter.",
+      );
+      return;
+    }
 
     loginUser(email, password)
       .then((result) => {
@@ -45,6 +57,7 @@ const Login = () => {
                 type="email"
                 className="input"
                 placeholder="Email"
+                required
               />
               {/* password */}
               <label className="label">Password</label>
@@ -53,7 +66,9 @@ const Login = () => {
                 type="password"
                 className="input"
                 placeholder="Password"
+                required
               />
+              <p className="text-xs text-red-500">{error}</p>
               <div>
                 <a className="link link-hover">Forgot password?</a>
               </div>

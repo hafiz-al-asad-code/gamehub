@@ -1,8 +1,9 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import { Link } from "react-router";
 import AuthContext from "../contexts/AuthContext";
 
 const Register = () => {
+  const [error, setError] = useState("");
   const { registerUser, googleLogin } = use(AuthContext);
 
   const handleRegister = (e) => {
@@ -12,6 +13,17 @@ const Register = () => {
     const email = e.target.email.value;
     const password = e.target.password.value;
     console.log(name, photoURL, email, password);
+
+    const passwordRegEx = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
+
+    setError("");
+
+    if (!passwordRegEx.test(password)) {
+      setError(
+        "Password must contain at least 6 characters, including one uppercase and one lowercase letter.",
+      );
+      return;
+    }
 
     registerUser(email, password)
       .then((result) => {
@@ -47,6 +59,7 @@ const Register = () => {
                 type="text"
                 className="input"
                 placeholder="Your Name"
+                required
               />
               {/* photo URL */}
               <label className="label">Photo URL</label>
@@ -55,6 +68,7 @@ const Register = () => {
                 type="text"
                 className="input"
                 placeholder="Photo URL"
+                required
               />
               {/* email */}
               <label className="label">Email</label>
@@ -63,6 +77,7 @@ const Register = () => {
                 type="email"
                 className="input"
                 placeholder="Email"
+                required
               />
               {/* password */}
               <label className="label">Password</label>
@@ -71,7 +86,10 @@ const Register = () => {
                 type="password"
                 className="input"
                 placeholder="Password"
+                required
               />
+
+              <p className="text-sm text-red-500">{error}</p>
 
               <button className="btn btn-neutral mt-4 mb-2">Register</button>
 
