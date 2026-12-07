@@ -3,7 +3,7 @@ import { Link } from "react-router";
 
 const PopularGamesCard = ({ game }) => {
   return (
-    <Link to="/gameDetails">
+    <Link to={`/gameDetails/${game.id}`}>
       <div className="card bg-base-100 shadow-xl">
         <figure>
           <img src={game.coverPhoto} alt="Shoes" />

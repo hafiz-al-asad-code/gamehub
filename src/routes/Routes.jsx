@@ -25,8 +25,9 @@ export const router = createBrowserRouter([
         Component: About,
       },
       {
-        path: "/gameDetails",
+        path: "/gameDetails/:id",
         Component: GameDetails,
+        loader: () => fetch("/data.json"),
       },
     ],
   },
