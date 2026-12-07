@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import AuthContext from "../contexts/AuthContext";
 
 const Login = () => {
-  const { loginUser } = use(AuthContext);
+  const { loginUser, googleLogin } = use(AuthContext);
 
   const handleLogin = (e) => {
     e.preventDefault();
@@ -15,6 +15,16 @@ const Login = () => {
       .then((result) => {
         console.log(result.user);
         e.target.reset();
+      })
+      .catch((error) => {
+        console.log(error.message);
+      });
+  };
+
+  const handleLoginWithGoogle = () => {
+    googleLogin()
+      .then((result) => {
+        console.log(result.user);
       })
       .catch((error) => {
         console.log(error.message);
@@ -50,7 +60,11 @@ const Login = () => {
               <button className="btn btn-neutral mt-4 mb-2">Login</button>
 
               {/* Google */}
-              <button className="btn bg-white text-black border-[#e5e5e5]">
+              <button
+                type="button"
+                onClick={handleLoginWithGoogle}
+                className="btn bg-white text-black border-[#e5e5e5]"
+              >
                 <svg
                   aria-label="Google logo"
                   width="16"

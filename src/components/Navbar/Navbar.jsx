@@ -56,7 +56,9 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end space-x-3">
-          <a className="btn">Register</a>
+          <Link to="/register" className="btn">
+            Register
+          </Link>
           <Link to="/login" className="btn">
             Login
           </Link>
