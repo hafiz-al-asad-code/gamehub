@@ -4,6 +4,8 @@ import About from "../pages/About";
 import Home from "../pages/Home";
 import GameDetails from "../pages/GameDetails";
 import Games from "../pages/Games";
+import Login from "../pages/Login";
+import Register from "../pages/Register";
 
 export const router = createBrowserRouter([
   {
@@ -28,6 +30,14 @@ export const router = createBrowserRouter([
         path: "/gameDetails/:id",
         Component: GameDetails,
         loader: () => fetch("/data.json"),
+      },
+      {
+        path: "/login",
+        Component: Login,
+      },
+      {
+        path: "/register",
+        Component: Register,
       },
     ],
   },
