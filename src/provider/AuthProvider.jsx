@@ -3,6 +3,7 @@ import AuthContext from "../contexts/AuthContext";
 import {
   createUserWithEmailAndPassword,
   GoogleAuthProvider,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signInWithPopup,
 } from "firebase/auth";
@@ -23,10 +24,15 @@ const AuthProvider = ({ children }) => {
     return signInWithPopup(auth, googleProvider);
   };
 
+  const forgetPasswordUser = (email) => {
+    return sendPasswordResetEmail(auth, email);
+  };
+
   const authInfo = {
     registerUser,
     loginUser,
     googleLogin,
+    forgetPasswordUser,
   };
 
   return <AuthContext value={authInfo}>{children}</AuthContext>;

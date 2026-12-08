@@ -6,6 +6,7 @@ import GameDetails from "../pages/GameDetails";
 import Games from "../pages/Games";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
+import ForgetPassword from "../pages/ForgetPassword";
 
 export const router = createBrowserRouter([
   {
@@ -38,6 +39,10 @@ export const router = createBrowserRouter([
       {
         path: "/register",
         Component: Register,
+      },
+      {
+        path: "/forgetPassword",
+        Component: ForgetPassword,
       },
     ],
   },

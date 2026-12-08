@@ -1,16 +1,17 @@
 import React, { use, useState } from "react";
 import { Link } from "react-router";
 import AuthContext from "../contexts/AuthContext";
+import { toast } from "react-toastify";
 
 const Login = () => {
   const [error, setError] = useState("");
+  const [forgetPasswordEmail, setForgetPasswordEmail] = useState("");
   const { loginUser, googleLogin } = use(AuthContext);
 
   const handleLogin = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
-    console.log(email, password);
 
     const passwordRegEx = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
 
@@ -26,10 +27,12 @@ const Login = () => {
     loginUser(email, password)
       .then((result) => {
         console.log(result.user);
+        toast("Login successfully");
         e.target.reset();
       })
       .catch((error) => {
         console.log(error.message);
+        setError(error.code);
       });
   };
 
@@ -37,9 +40,11 @@ const Login = () => {
     googleLogin()
       .then((result) => {
         console.log(result.user);
+        toast("Login successfully");
       })
       .catch((error) => {
         console.log(error.message);
+        setError(error.code);
       });
   };
 
@@ -53,6 +58,7 @@ const Login = () => {
               {/* email */}
               <label className="label">Email</label>
               <input
+                onChange={(e) => setForgetPasswordEmail(e.target.value)}
                 name="email"
                 type="email"
                 className="input"
@@ -68,10 +74,16 @@ const Login = () => {
                 placeholder="Password"
                 required
               />
-              <p className="text-xs text-red-500">{error}</p>
               <div>
-                <a className="link link-hover">Forgot password?</a>
+                <Link
+                  to="/forgetPassword"
+                  state={{ email: forgetPasswordEmail }}
+                  className="link link-hover"
+                >
+                  Forgot password?
+                </Link>
               </div>
+              <p className="text-xs text-red-500">{error}</p>
               <button className="btn btn-neutral mt-4 mb-2">Login</button>
 
               {/* Google */}
