@@ -1,12 +1,13 @@
 import { createBrowserRouter } from "react-router";
 import Root from "../layouts/Root";
-import About from "../pages/About";
 import Home from "../pages/Home";
 import GameDetails from "../pages/GameDetails";
 import Games from "../pages/Games";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
 import ForgetPassword from "../pages/ForgetPassword";
+import MyProfile from "../pages/MyProfile";
+import UpdateProfile from "../pages/UpdateProfile";
 
 export const router = createBrowserRouter([
   {
@@ -24,8 +25,12 @@ export const router = createBrowserRouter([
         loader: () => fetch("/data.json"),
       },
       {
-        path: "/about",
-        Component: About,
+        path: "/myProfile",
+        Component: MyProfile,
+      },
+      {
+        path: "/updateProfile",
+        Component: UpdateProfile,
       },
       {
         path: "/gameDetails/:id",
