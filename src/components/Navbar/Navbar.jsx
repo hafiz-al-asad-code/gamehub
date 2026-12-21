@@ -1,7 +1,10 @@
-import React from "react";
+import React, { use } from "react";
 import { Link, NavLink } from "react-router";
+import AuthContext from "../../contexts/AuthContext";
 
 const Navbar = () => {
+  const { user, logoutUser } = use(AuthContext);
+
   const links = (
     <>
       <li>
@@ -15,6 +18,16 @@ const Navbar = () => {
       </li>
     </>
   );
+
+  const handleLogout = () => {
+    logoutUser()
+      .then(() => {
+        console.log("logged out successfully");
+      })
+      .catch((error) => {
+        console.log(error.message);
+      });
+  };
 
   return (
     <div className="bg-base-100 shadow-sm">
@@ -55,13 +68,31 @@ const Navbar = () => {
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
-        <div className="navbar-end space-x-3">
-          <Link to="/register" className="btn">
-            Register
-          </Link>
-          <Link to="/login" className="btn">
-            Login
-          </Link>
+
+        <div className="navbar-end">
+          {user ? (
+            <div className="flex items-center space-x-3">
+              <Link to="/myProfile">
+                <img
+                  className="border-2 border-gray-400 rounded-full h-[45px]"
+                  src={user.photoURL}
+                  alt=""
+                />
+              </Link>
+              <button onClick={handleLogout} className="btn">
+                Logout
+              </button>
+            </div>
+          ) : (
+            <div className="space-x-3">
+              <Link to="/register" className="btn">
+                Register
+              </Link>
+              <Link to="/login" className="btn">
+                Login
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </div>

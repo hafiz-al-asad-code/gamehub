@@ -6,7 +6,7 @@ import Newsletter from "../components/Newletter/Newsletter";
 
 const Home = () => {
   const data = useLoaderData();
-  console.log(data);
+
   return (
     <div>
       <Banner data={data}></Banner>

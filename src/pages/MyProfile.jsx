@@ -1,13 +1,17 @@
-import React from "react";
+import React, { use } from "react";
 import { Link } from "react-router";
+import AuthContext from "../contexts/AuthContext";
 
 const MyProfile = () => {
+  const { user } = use(AuthContext);
+
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100 px-2.5 lg:px-0">
-      <div className="card bg-base-100 w-96 shadow-md h-fit">
+      <div className="card bg-base-100 w-96 shadow-md h-fit pt-6">
         <figure>
           <img
-            src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+            src={user.photoURL}
+            className="w-[200px] h-[200px]"
             alt="Shoes"
           />
         </figure>
