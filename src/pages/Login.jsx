@@ -1,5 +1,5 @@
 import React, { use, useState } from "react";
-import { Link } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import AuthContext from "../contexts/AuthContext";
 import { toast } from "react-toastify";
 
@@ -7,6 +7,9 @@ const Login = () => {
   const [error, setError] = useState("");
   const [forgetPasswordEmail, setForgetPasswordEmail] = useState("");
   const { loginUser, googleLogin } = use(AuthContext);
+  const location = useLocation();
+  const navigate = useNavigate();
+  console.log(location);
 
   const handleLogin = (e) => {
     e.preventDefault();
@@ -29,6 +32,7 @@ const Login = () => {
         console.log(result.user);
         toast("Login successfully");
         e.target.reset();
+        navigate(location.state || "/");
       })
       .catch((error) => {
         console.log(error.message);
@@ -41,6 +45,7 @@ const Login = () => {
       .then((result) => {
         console.log(result.user);
         toast("Login successfully");
+        navigate(location.state || "/");
       })
       .catch((error) => {
         console.log(error.message);

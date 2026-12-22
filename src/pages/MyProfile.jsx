@@ -10,7 +10,10 @@ const MyProfile = () => {
       <div className="card bg-base-100 w-96 shadow-md h-fit pt-6">
         <figure>
           <img
-            src={user.photoURL}
+            src={
+              user.photoURL ||
+              "https://img.icons8.com/?size=100&id=13042&format=png&color=000000"
+            }
             className="w-[200px] h-[200px]"
             alt="Shoes"
           />

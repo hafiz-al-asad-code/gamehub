@@ -1,10 +1,11 @@
 import React, { use, useState } from "react";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import AuthContext from "../contexts/AuthContext";
 
 const Register = () => {
   const [error, setError] = useState("");
   const { registerUser, googleLogin } = use(AuthContext);
+  const navigate = useNavigate();
 
   const handleRegister = (e) => {
     e.preventDefault();
@@ -29,6 +30,7 @@ const Register = () => {
       .then((result) => {
         console.log(result.user);
         e.target.reset();
+        navigate("/");
       })
       .catch((error) => {
         console.log(error.message);
@@ -39,6 +41,7 @@ const Register = () => {
     googleLogin()
       .then((result) => {
         console.log(result.user);
+        navigate("/");
       })
       .catch((error) => {
         console.log(error.message);

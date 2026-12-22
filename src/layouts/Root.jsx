@@ -11,11 +11,7 @@ const Root = () => {
   return (
     <div>
       <Navbar></Navbar>
-      {loading ? (
-        <span className="loading loading-spinner loading-xl"></span>
-      ) : (
-        <Outlet></Outlet>
-      )}
+      <Outlet></Outlet>
       <Footer></Footer>
 
       <ToastContainer></ToastContainer>

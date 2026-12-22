@@ -8,6 +8,7 @@ import Register from "../pages/Register";
 import ForgetPassword from "../pages/ForgetPassword";
 import MyProfile from "../pages/MyProfile";
 import UpdateProfile from "../pages/UpdateProfile";
+import PrivateRoute from "./PrivateRoute";
 
 export const router = createBrowserRouter([
   {
@@ -26,7 +27,11 @@ export const router = createBrowserRouter([
       },
       {
         path: "/myProfile",
-        Component: MyProfile,
+        element: (
+          <PrivateRoute>
+            <MyProfile></MyProfile>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/updateProfile",
@@ -34,7 +39,11 @@ export const router = createBrowserRouter([
       },
       {
         path: "/gameDetails/:id",
-        Component: GameDetails,
+        element: (
+          <PrivateRoute>
+            <GameDetails></GameDetails>
+          </PrivateRoute>
+        ),
         loader: () => fetch("/data.json"),
       },
       {
