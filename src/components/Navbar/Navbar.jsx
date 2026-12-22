@@ -74,7 +74,7 @@ const Navbar = () => {
             <div className="flex items-center space-x-3">
               <Link to="/myProfile">
                 <img
-                  className="border-2 border-gray-400 rounded-full h-[45px]"
+                  className="border-2 border-gray-400 rounded-full h-[45px] w-[45px]"
                   src={
                     user.photoURL ||
                     "https://img.icons8.com/?size=100&id=13042&format=png&color=000000"

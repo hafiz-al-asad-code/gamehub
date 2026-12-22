@@ -4,7 +4,7 @@ import AuthContext from "../contexts/AuthContext";
 
 const Register = () => {
   const [error, setError] = useState("");
-  const { registerUser, googleLogin } = use(AuthContext);
+  const { registerUser, googleLogin, updateUser } = use(AuthContext);
   const navigate = useNavigate();
 
   const handleRegister = (e) => {
@@ -31,6 +31,20 @@ const Register = () => {
         console.log(result.user);
         e.target.reset();
         navigate("/");
+
+        // update user profile
+        const userDetails = {
+          displayName: name,
+          photoURL: photoURL,
+        };
+
+        updateUser(userDetails)
+          .then(() => {
+            console.log("profile updated");
+          })
+          .catch((error) => {
+            console.log(error.message);
+          });
       })
       .catch((error) => {
         console.log(error.message);

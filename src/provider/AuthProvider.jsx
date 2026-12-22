@@ -8,6 +8,7 @@ import {
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
+  updateProfile,
 } from "firebase/auth";
 import { auth } from "../firebase/firebase.config";
 
@@ -37,6 +38,10 @@ const AuthProvider = ({ children }) => {
     return signOut(auth);
   };
 
+  const updateUser = (userDetails) => {
+    return updateProfile(auth.currentUser, userDetails);
+  };
+
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       console.log("from observer", currentUser);
@@ -57,6 +62,7 @@ const AuthProvider = ({ children }) => {
     googleLogin,
     forgetPasswordUser,
     logoutUser,
+    updateUser,
   };
 
   return <AuthContext value={authInfo}>{children}</AuthContext>;

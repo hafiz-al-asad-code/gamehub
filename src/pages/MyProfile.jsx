@@ -19,7 +19,7 @@ const MyProfile = () => {
           />
         </figure>
         <div className="card-body">
-          <h2 className="card-title">Hafiz Al Asad Bhuiyan</h2>
+          <h2 className="card-title">{user.displayName}</h2>
           <div className="card-actions justify-end mt-4">
             <Link to="/updateProfile">
               <button className="btn btn-primary">Update Profile</button>
