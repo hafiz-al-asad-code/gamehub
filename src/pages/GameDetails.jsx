@@ -11,6 +11,7 @@ const GameDetails = () => {
 
   return (
     <div className="max-w-[1440px] mx-auto my-[50px] space-y-[30px] px-2.5 lg:px-0">
+      <title>Game Details - GameHub</title>
       <h2 className="text-4xl font-bold">{filteredGame.title}</h2>
       <img
         src={filteredGame.coverPhoto}

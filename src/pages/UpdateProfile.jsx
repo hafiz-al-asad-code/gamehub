@@ -30,6 +30,7 @@ const UpdateProfile = () => {
 
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100 px-2.5 lg:px-0">
+      <title>Update Profile - GameHub</title>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
         <div className="card-body">
           <h1 className="text-3xl font-bold text-center">

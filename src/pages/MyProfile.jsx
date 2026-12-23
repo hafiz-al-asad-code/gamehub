@@ -7,6 +7,7 @@ const MyProfile = () => {
 
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100 px-2.5 lg:px-0">
+      <title>My Profile - GameHub</title>
       <div className="card bg-base-100 w-96 shadow-md h-fit pt-6">
         <figure>
           <img

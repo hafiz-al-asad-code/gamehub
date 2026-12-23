@@ -29,6 +29,7 @@ const ForgetPassword = () => {
 
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100 px-2.5 lg:px-0">
+      <title>Forget Password - GameHub</title>
       <div className="card bg-base-100 w-full max-w-2xl shrink-0 shadow-2xl">
         <div className="card-body">
           <h1 className="text-3xl font-bold text-center">

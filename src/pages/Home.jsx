@@ -9,6 +9,8 @@ const Home = () => {
 
   return (
     <div>
+      <title>Home - GameHub</title>
+
       <Banner data={data}></Banner>
       <PopularGames data={data}></PopularGames>
       <Newsletter></Newsletter>
