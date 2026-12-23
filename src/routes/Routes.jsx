@@ -9,6 +9,7 @@ import ForgetPassword from "../pages/ForgetPassword";
 import MyProfile from "../pages/MyProfile";
 import UpdateProfile from "../pages/UpdateProfile";
 import PrivateRoute from "./PrivateRoute";
+import Error404 from "../pages/Error404";
 
 export const router = createBrowserRouter([
   {
@@ -57,6 +58,10 @@ export const router = createBrowserRouter([
       {
         path: "/forgetPassword",
         Component: ForgetPassword,
+      },
+      {
+        path: "*",
+        Component: Error404,
       },
     ],
   },
