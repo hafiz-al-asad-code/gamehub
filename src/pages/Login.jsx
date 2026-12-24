@@ -9,7 +9,6 @@ const Login = () => {
   const { loginUser, googleLogin } = use(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
-  console.log(location);
 
   const handleLogin = (e) => {
     e.preventDefault();
@@ -29,7 +28,7 @@ const Login = () => {
 
     loginUser(email, password)
       .then((result) => {
-        console.log(result.user);
+        // console.log(result.user);
         toast("Login successfully");
         e.target.reset();
         navigate(location.state || "/");
@@ -43,7 +42,7 @@ const Login = () => {
   const handleLoginWithGoogle = () => {
     googleLogin()
       .then((result) => {
-        console.log(result.user);
+        // console.log(result.user);
         toast("Login successfully");
         navigate(location.state || "/");
       })

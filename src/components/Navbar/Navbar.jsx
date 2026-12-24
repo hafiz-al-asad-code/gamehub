@@ -22,7 +22,7 @@ const Navbar = () => {
   const handleLogout = () => {
     logoutUser()
       .then(() => {
-        console.log("logged out successfully");
+        // console.log("logged out successfully");
       })
       .catch((error) => {
         console.log(error.message);

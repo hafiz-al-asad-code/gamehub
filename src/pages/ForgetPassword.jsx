@@ -13,11 +13,9 @@ const ForgetPassword = () => {
   const handleForgetPassword = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
-    console.log(email);
 
     forgetPasswordUser(email)
       .then(() => {
-        console.log("reset password");
         toast("Password reset email has been sent");
         window.open("https://mail.google.com", "_blank");
         navigate("/login");

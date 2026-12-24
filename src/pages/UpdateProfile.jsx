@@ -11,7 +11,6 @@ const UpdateProfile = () => {
 
     const name = e.target.name.value;
     const photoURL = e.target.photoURL.value;
-    console.log(name, photoURL);
 
     const userDetails = {
       displayName: name,
@@ -20,7 +19,7 @@ const UpdateProfile = () => {
 
     updateUser(userDetails)
       .then(() => {
-        console.log("profile updated");
+        // console.log("profile updated");
         navigate("/myProfile");
       })
       .catch((error) => {

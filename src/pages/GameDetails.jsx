@@ -4,10 +4,8 @@ import { useLoaderData, useParams } from "react-router";
 const GameDetails = () => {
   const data = useLoaderData();
   const { id } = useParams();
-  console.log(id);
 
   const filteredGame = data.find((game) => game.id === id);
-  console.log(filteredGame);
 
   return (
     <div className="max-w-[1440px] mx-auto my-[50px] space-y-[30px] px-2.5 lg:px-0">

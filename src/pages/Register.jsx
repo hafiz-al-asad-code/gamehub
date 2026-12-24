@@ -13,7 +13,6 @@ const Register = () => {
     const photoURL = e.target.photoURL.value;
     const email = e.target.email.value;
     const password = e.target.password.value;
-    console.log(name, photoURL, email, password);
 
     const passwordRegEx = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
 
@@ -28,7 +27,7 @@ const Register = () => {
 
     registerUser(email, password)
       .then((result) => {
-        console.log(result.user);
+        // console.log(result.user);
         e.target.reset();
         navigate("/");
 
@@ -40,7 +39,7 @@ const Register = () => {
 
         updateUser(userDetails)
           .then(() => {
-            console.log("profile updated");
+            // console.log("profile updated");
           })
           .catch((error) => {
             console.log(error.message);
@@ -54,7 +53,7 @@ const Register = () => {
   const handleLoginWithGoogle = () => {
     googleLogin()
       .then((result) => {
-        console.log(result.user);
+        // console.log(result.user);
         navigate("/");
       })
       .catch((error) => {
